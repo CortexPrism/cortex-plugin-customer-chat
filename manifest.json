@@ -1,0 +1,30 @@
+{
+  "name": "cortex-plugin-customer-chat",
+  "version": "1.0.0",
+  "description": "Customer Chat Triage — Intercom/Zendesk Chat/Drift/Crisp for first-line support, FAQ, diagnostic collection",
+  "kind": "esm",
+  "entryPoint": "mod.ts",
+  "runtime": "deno",
+  "author": "CortexPrism",
+  "license": "MIT",
+  "repository": "https://github.com/CortexPrism/cortex-plugin-customer-chat",
+  "homepage": "https://cortexprism.io/marketplace/plugins/customer-chat",
+  "capabilities": ["tools", "network:fetch"],
+  "tools": [
+    { "name": "chat_triage", "description": "Classify and route incoming chat", "params": [] },
+    { "name": "chat_answer_faq", "description": "Answer FAQ from knowledge base", "params": [] },
+    {
+      "name": "chat_collect_diagnostics",
+      "description": "Collect logs and environment info",
+      "params": []
+    },
+    {
+      "name": "chat_escalate",
+      "description": "Escalate to human agent with full context",
+      "params": []
+    }
+  ],
+  "dependencies": {},
+  "peerDependencies": { "cortex": ">=1.0.0" },
+  "aiDisclosure": { "tools": ["Kilo (DeepSeek) — batch scaffold"], "humanReview": true }
+}
