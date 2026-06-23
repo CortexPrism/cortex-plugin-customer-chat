@@ -1,7 +1,7 @@
 {
   "name": "cortex-plugin-customer-chat",
-  "version": "1.0.0",
-  "description": "Customer Chat Triage — Intercom/Zendesk Chat/Drift/Crisp for first-line support, FAQ, diagnostic collection",
+  "version": "1.0.1",
+  "description": "Customer Chat Triage \u2014 Intercom/Zendesk Chat/Drift/Crisp for first-line support, FAQ, diagnostic collection",
   "kind": "esm",
   "entryPoint": "mod.ts",
   "runtime": "deno",
@@ -9,10 +9,21 @@
   "license": "MIT",
   "repository": "https://github.com/CortexPrism/cortex-plugin-customer-chat",
   "homepage": "https://cortexprism.io/marketplace/plugins/customer-chat",
-  "capabilities": ["tools", "network:fetch"],
+  "capabilities": [
+    "tools",
+    "network:fetch"
+  ],
   "tools": [
-    { "name": "chat_triage", "description": "Classify and route incoming chat", "params": [] },
-    { "name": "chat_answer_faq", "description": "Answer FAQ from knowledge base", "params": [] },
+    {
+      "name": "chat_triage",
+      "description": "Classify and route incoming chat",
+      "params": []
+    },
+    {
+      "name": "chat_answer_faq",
+      "description": "Answer FAQ from knowledge base",
+      "params": []
+    },
     {
       "name": "chat_collect_diagnostics",
       "description": "Collect logs and environment info",
@@ -25,6 +36,13 @@
     }
   ],
   "dependencies": {},
-  "peerDependencies": { "cortex": ">=1.0.0" },
-  "aiDisclosure": { "tools": ["Kilo (DeepSeek) — batch scaffold"], "humanReview": true }
+  "peerDependencies": {
+    "cortex": ">=0.51.0"
+  },
+  "aiDisclosure": {
+    "tools": [
+      "Kilo (DeepSeek) \u2014 batch scaffold"
+    ],
+    "humanReview": true
+  }
 }
